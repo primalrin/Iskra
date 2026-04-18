@@ -1,0 +1,5 @@
+; Sum of squares from 1 to 5
+(let numbers (range 1 5)
+  (fold (fun (acc x) (+ acc x))
+        0
+        (map (fun (x) (* x x)) numbers)))
